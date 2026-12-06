@@ -1,0 +1,784 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wojciech Ciebiera – informatyk, helpdesk i strony WWW</title>
+<meta name="description" content="Wojciech Ciebiera, Cieszyn. Informatyk helpdesk (PC Help): serwis i konfiguracja komputerów, drukarek i sieci, projektowanie stron internetowych.">
+<meta name="author" content="Wojciech Ciebiera">
+<meta property="og:title" content="Wojciech Ciebiera – informatyk, helpdesk i strony WWW">
+<meta property="og:description" content="Serwis komputerów, pomoc zdalna i strony WWW. Cieszyn.">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#141517">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Wojciech Ciebiera","jobTitle":"Informatyk helpdesk i twórca stron internetowych","email":"mailto:wojciech@ciebiera.int.pl","address":{"@type":"PostalAddress","addressLocality":"Cieszyn","addressCountry":"PL"},"knowsAbout":["Helpdesk","Serwis komputerów","Sieci komputerowe","Tworzenie stron internetowych","PHP","MySQL","Next.js","React","TypeScript","AI"],"workExample":[{"@type":"WebSite","name":"Retro Arena","url":"https://retroarena.pl"},{"@type":"WebSite","name":"Evol Miniatures","url":"https://evolminiatures.com"}]}</script>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Crect%20width%3D%2264%22%20height%3D%2264%22%20rx%3D%2214%22%20fill%3D%22%23e9eaec%22/%3E%3Cg%20transform%3D%22translate%285%2013%29%20scale%28.27%29%22%3E%3Cpolygon%20points%3D%228%2C16%2042%2C16%2072%2C124%2046%2C124%22%20fill%3D%22%23111214%22/%3E%3Cpolygon%20points%3D%2246%2C124%2072%2C124%20112%2C30%2086%2C30%22%20fill%3D%22%235a5e66%22/%3E%3Cpolygon%20points%3D%2286%2C30%20112%2C30%20142%2C124%20116%2C124%22%20fill%3D%22%23111214%22/%3E%3Cpolygon%20points%3D%22116%2C124%20142%2C124%20192%2C16%20158%2C16%22%20fill%3D%22%23ff4f00%22/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday-professional, calm and exact: a technician's portfolio
+   IDEA a precision measuring instrument: the career is read off one long scale
+   PICTURE horizontal scale 2003→dziś, nauka above, praca below, orange pointer at "dziś", live readout
+   COLOUR aluminium #e9eaec ground, black ink, orange #ff4f00 pointer; night #141517
+   TYPE Geist 600 display + Geist text
+   LAYOUT laptop: name + photo row, scale full width under it; phone: name, photo, scale (scroll), sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#e9eaec,#141517);--panel:light-dark(#f6f6f7,#1d1f22);--ink:light-dark(#111214,#eceef0);--mute:light-dark(#55585e,#a3a7ae);--rule:light-dark(#c9cbcf,#33363b);--or:#ff4f00;--orink:light-dark(#c23c00,#ff7a3d);--edu:light-dark(#2b2d31,#c9ccd1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.4vw,40px)}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:4px}
+@media(min-width:901px){.intro,.rhead p,.sec-h p,.contact p,.cap{text-align:justify;hyphens:auto;-webkit-hyphens:auto}}
+@media(min-width:1800px){body{zoom:1.1}}
+@media(min-width:2300px){body{zoom:1.3}}
+@media(min-width:3200px){body{zoom:1.7}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;padding:12px max(5vw,16px)}
+.brand{font-weight:600;text-decoration:none;margin-right:auto;display:flex;align-items:center;gap:10px}
+.brand svg{width:32px;height:22px;flex:none;color:var(--ink);--fold:light-dark(#5a5e66,#9ca1a9)}
+.nav nav{display:flex;flex-wrap:wrap;gap:4px 18px}
+.nav nav a{text-decoration:none;color:var(--mute);font-size:15px;padding:6px 0}
+.nav nav a:hover{color:var(--ink)}
+.mbtn{display:none;order:2;align-items:center;gap:4px;min-height:44px;padding:0 14px;border:1.5px solid var(--rule);border-radius:999px;background:none;color:var(--ink);font:inherit;font-size:15px;cursor:pointer}
+.mbtn span{display:none}
+@media(max-width:900px){.mbtn{display:inline-flex}.nav nav{display:none;order:3;flex-basis:100%;flex-direction:column;gap:0;padding:4px 0 8px}.nav nav.open{display:flex}.nav nav a{padding:12px 0;border-top:1px solid var(--rule);font-size:16px;color:var(--ink)}}
+</style>
+<header class="nav"><div class="wrap">
+  <button class="mbtn" id="mbtn" aria-expanded="false" aria-controls="mnav"><span></span><span></span><span></span><b>Menu</b></button>
+  <a class="brand" href="#start"><svg viewBox="0 0 200 140" aria-hidden="true"><polygon points="8,16 42,16 72,124 46,124" fill="currentColor"/><polygon points="46,124 72,124 112,30 86,30" fill="var(--fold)"/><polygon points="86,30 112,30 142,124 116,124" fill="currentColor"/><polygon points="116,124 142,124 192,16 158,16" fill="#ff4f00"/><polygon points="86,30 112,30 99,60" fill="currentColor" opacity=".35"/></svg>Wojciech Ciebiera</a>
+  <nav id="mnav">
+    <a href="#realizacje">Realizacje</a>
+    <a href="#doswiadczenie">Doświadczenie</a>
+    <a href="#umiejetnosci">Umiejętności</a>
+    <a href="#wyksztalcenie">Wykształcenie</a>
+    <a href="#kontakt">Kontakt</a>
+  </nav>
+</div></header>
+
+<style>
+.hero{padding-bottom:0}
+.top{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:clamp(24px,4vw,56px);align-items:end}
+.hero h1{font-size:clamp(44px,7vw,84px);line-height:1}
+.role{font-size:clamp(19px,2vw,23px);font-weight:500;margin:18px 0 0;color:var(--mute)}
+.role b{color:var(--ink);font-weight:600}
+.intro{max-width:62ch;font-size:17px;margin:18px 0 26px}
+.cta{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;border:1.5px solid var(--ink);font:inherit;font-weight:500;text-decoration:none;background:none;color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn:hover{border-color:var(--or)}
+.btn.pri:hover{background:var(--or);border-color:var(--or);color:#111}
+.photo{width:clamp(150px,18vw,220px);aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:var(--panel);border:1px solid var(--rule);position:relative}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.photo::after{content:"";position:absolute;right:12px;bottom:12px;width:12px;height:12px;border-radius:50%;background:var(--or);box-shadow:0 0 0 4px color-mix(in srgb,var(--or) 25%,transparent)}
+@media(max-width:600px){.top{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:140px}}
+</style>
+<section class="band hero" id="start"><div class="wrap">
+  <div class="top">
+    <div>
+      <h1>Wojciech Ciebiera</h1>
+      <p class="role"><b>Informatyk, helpdesk i strony WWW.</b> Cieszyn</p>
+      <p class="intro">Magister inżynier informatyki. Od 2018 roku w ramach PC Help pomagam klientom zdalnie i na miejscu: naprawiam, składam i konfiguruję komputery, drukarki oraz sieci. Wcześniej projektowałem strony internetowe, budowałem sklep internetowy od podstaw w PHP i administrowałem systemami w urzędzie.</p>
+      <div class="cta">
+        <a class="btn pri" href="#kontakt">Napisz do mnie</a>
+        <a class="btn" href="#realizacje">Zobacz realizacje</a>
+      </div>
+    </div>
+    <div class="photo"><img src="img/wojciech-ciebiera.jpg" width="480" height="640" alt="Portret: Wojciech Ciebiera"></div>
+  </div>
+</div></section>
+
+<style>
+.inst{padding-top:clamp(28px,4vw,48px)}
+.panel{background:var(--panel);border:1px solid var(--rule);border-radius:18px;padding:clamp(18px,2.6vw,30px)}
+.readout{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 22px;align-items:baseline;padding-bottom:18px;border-bottom:1px solid var(--rule);min-height:98px}
+.ro-years{font-size:clamp(30px,3.8vw,46px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--orink);white-space:nowrap;font-variant-numeric:tabular-nums}
+.ro-name{font-size:19px;font-weight:600;line-height:1.25}
+.ro-sub{color:var(--mute);font-size:15px}
+.ro-kind{font-size:14px;color:var(--mute);white-space:nowrap}
+.scwrap{overflow:hidden;padding:0 4px}.scale{position:relative;height:276px;margin-top:8px}
+.vlist{display:none;list-style:none;margin:8px 0 0;padding:0}
+.vlist li{border-bottom:1px solid var(--rule)}
+.vlist button{all:unset;box-sizing:border-box;display:grid;grid-template-columns:7.2em minmax(0,1fr);gap:12px;width:100%;padding:12px 0;cursor:pointer}
+.vlist .y{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.vlist .n{display:flex;gap:10px;align-items:baseline}
+.vlist .n::before{content:"";flex:none;width:10px;height:10px;border-radius:50%;background:var(--ink);transform:translateY(-1px)}
+.vlist .e .n::before{background:transparent;border:2px solid var(--edu)}
+.vlist .c .n::before{background:var(--or)}
+.vlist small{color:var(--mute);font-size:14px;display:block}
+@media(max-width:1100px){.scwrap{display:none}.vlist{display:block}.hint{display:none}}
+.lane-l{position:absolute;right:0;font-size:13px;color:var(--mute)}
+.track{position:absolute;left:0;right:0;height:14px;border-radius:7px;background:color-mix(in srgb,var(--rule) 55%,transparent)}
+.seg{position:absolute;height:14px;border-radius:7px;border:0;padding:0;cursor:pointer;min-width:6px}
+.seg.edu{background:var(--edu)}
+.seg.sj{background:var(--ink)}
+.seg.now{background:var(--or)}
+.seg:hover,.seg.on{box-shadow:0 0 0 3px var(--panel),0 0 0 5px var(--or)}
+.lbl{position:absolute;font-size:13px;line-height:1.25;white-space:nowrap;color:var(--ink);cursor:pointer;background:none;border:0;padding:0;font-family:inherit;text-align:left}
+.lbl small{display:block;color:var(--mute);font-size:13px}
+.lbl::before{content:"";position:absolute;left:0;width:1px;background:var(--rule)}
+.lbl.up::before{top:100%;height:var(--l)}
+.lbl.dn::before{bottom:100%;height:var(--l)}
+.ruler{position:absolute;left:0;right:0;top:124px;height:22px;border-top:1px solid var(--ink)}
+.tick{position:absolute;top:0;width:1px;background:var(--ink)}
+.tick span{position:absolute;top:10px;left:50%;transform:translateX(-50%);font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.ptr{position:absolute;top:8px;bottom:0;width:2px;background:var(--or)}
+.ptr b{position:absolute;top:-2px;right:8px;font-size:13px;font-weight:600;color:var(--orink);white-space:nowrap}
+.hint{font-size:13px;color:var(--mute);margin:10px 0 0}
+@media(max-width:600px){.readout{grid-template-columns:minmax(0,1fr)}.ro-kind{order:-1}}
+</style>
+<section class="band inst" aria-labelledby="sc-t"><div class="wrap">
+  <h2 id="sc-t" class="sr" style="position:absolute;left:-9999px">Oś czasu kariery</h2>
+  <div class="panel">
+    <div class="readout" aria-live="polite">
+      <div class="ro-years" id="roY"></div>
+      <div><div class="ro-name" id="roN"></div><div class="ro-sub" id="roS"></div></div>
+      <div class="ro-kind" id="roK"></div>
+    </div>
+    <div class="scwrap"><div class="scale" id="scale"></div></div><ol class="vlist" id="vlist"></ol>
+    <p class="hint">Najedź lub kliknij odcinek, aby odczytać szczegóły. Kliknięcie przenosi do opisu.</p>
+  </div>
+</div></section>
+
+<style>
+.real{background:#131518;color:#eceef0}
+.real .sec-h p{color:#a9adb4}
+.rhead{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:20px 48px;align-items:start;margin-bottom:clamp(24px,3vw,36px)}
+.rhead h3{font-size:clamp(30px,3.6vw,44px);display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.rhead h3 small{font-size:14px;font-weight:500;letter-spacing:0;color:#111;background:#ff4f00;border-radius:999px;padding:3px 12px}
+.rhead p{margin:14px 0 0;font-size:17px;max-width:62ch;color:#d4d6da}
+.facts{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;margin:0;font-size:15px;padding:18px 20px;border:1px solid #2c2f34;border-radius:14px;background:#1a1c20}
+.facts dt{color:#a9adb4}
+.facts dd{margin:0}
+.facts a{color:#ff8a52;font-weight:600}
+.viewer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,260px);gap:clamp(16px,2.5vw,32px);align-items:end}
+.browser{border-radius:12px;overflow:hidden;border:1px solid #33363b;background:#0d0e10;box-shadow:0 20px 40px -24px #000}
+.bar3{display:flex;align-items:center;gap:7px;padding:10px 14px;background:#202226;border-bottom:1px solid #33363b}
+.bar3 i{width:10px;height:10px;border-radius:50%;background:#4a4d53}
+.bar3 i:first-child{background:#ff4f00}
+.url{margin-left:10px;flex:1;max-width:340px;font-size:13px;color:#a9adb4;background:#131518;border-radius:6px;padding:4px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.shot{display:block;width:100%;padding:0;border:0;background:none;cursor:zoom-in}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.phone{border:9px solid #26282c;border-radius:30px;overflow:hidden;background:#0d0e10;aspect-ratio:390/845;position:relative;box-shadow:0 20px 40px -24px #000}
+.phone button{all:unset;cursor:zoom-in;display:block;height:100%}
+.phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.cap{margin:12px 0 0;font-size:15px;color:#d4d6da;min-height:3.2em}
+.cap b{color:#fff}
+.pswap{display:flex;gap:8px;margin-top:12px;justify-content:center}
+.pswap button{min-height:36px;padding:0 14px;border-radius:999px;border:1px solid #3a3d43;background:none;color:#d4d6da;font:inherit;font-size:13px;cursor:pointer}
+.pswap button[aria-pressed=true]{background:#eceef0;color:#111;border-color:#eceef0}
+.thumbs{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:20px}
+.th{all:unset;box-sizing:border-box;cursor:pointer;border-radius:10px;overflow:hidden;border:1px solid #2c2f34;background:#1a1c20}
+.th img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;opacity:.75;transition:opacity .2s}
+.th span{display:block;padding:8px 10px;font-size:13px;color:#d4d6da;line-height:1.3}
+.th:hover img,.th[aria-current=true] img{opacity:1}
+.th[aria-current=true]{border-color:#ff4f00;box-shadow:0 0 0 1px #ff4f00}
+.th:focus-visible{outline:3px solid #ff4f00;outline-offset:2px}
+.feat{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:clamp(20px,2.6vw,36px);margin-top:clamp(32px,4vw,52px);padding-top:clamp(24px,3vw,36px);border-top:1px solid #2c2f34}
+.feat h4{font-size:18px;font-weight:600;margin:0 0 10px}
+.feat ul{list-style:none;margin:0;padding:0}
+.feat li{padding:7px 0 7px 18px;position:relative;font-size:15px;color:#d4d6da;border-bottom:1px solid #24262a}
+.feat li::before{content:"";position:absolute;left:0;top:1.05em;width:7px;height:2px;background:#ff4f00}
+.stack-t{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.stack-t span{font-size:13px;padding:2px 10px;border-radius:999px;border:1px solid #3a3d43;color:#d4d6da}
+.lb{border:0;padding:0;background:transparent;max-width:min(1366px,96vw);max-height:94vh;overflow:auto}
+.lb::backdrop{background:rgba(5,6,8,.88)}
+.lb img{display:block;max-width:100%;height:auto}
+.lb form{position:sticky;top:0;display:flex;justify-content:flex-end;padding:8px}
+.lb button{min-height:44px;padding:0 18px;border-radius:999px;border:0;background:#ff4f00;color:#111;font:inherit;font-weight:600;cursor:pointer}
+@media(max-width:820px){.rhead{grid-template-columns:minmax(0,1fr)}.viewer{grid-template-columns:minmax(0,1fr) minmax(0,170px)}}
+@media(max-width:560px){.viewer{grid-template-columns:minmax(0,1fr)}.pcol{max-width:220px;margin:0 auto}.thumbs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="band real" id="realizacje"><div class="wrap">
+  <div class="sec-h">
+    <h2>Realizacje</h2>
+    <p>Wybrane projekty sklepów, stron i aplikacji internetowych. Kliknij zrzut ekranu, aby zobaczyć go w pełnym rozmiarze.</p>
+  </div>
+  <article class="proj" data-proj="ra">
+  <div class="rhead">
+    <div>
+      <h3>Retro Arena <small>Next.js i AI</small></h3>
+      <p>Sklep internetowy z plakatami, obrazami na płótnie i matami na biurko w klimacie retro anime, drukowanymi na zamówienie (print on demand) i sprzedawanymi w Polsce oraz za granicą, w trzech wersjach językowych. Klient płaci BLIK-iem lub kartą, a zamówienie samo trafia do właściwej drukarni (Gelato, Printful lub Printify). AI pracuje po obu stronach: klientom odpowiada na pytania w czacie i pokazuje plakat na ich własnej ścianie, a w panelu przygotowuje opisy, tłumaczenia, grafiki i posty do mediów społecznościowych. Każdą propozycję AI właściciel sprawdza i zatwierdza, zanim trafi do sklepu.</p>
+    </div>
+    <dl class="facts">
+      <dt>Adres</dt><dd><a href="https://retroarena.pl" target="_blank" rel="noopener">retroarena.pl</a></dd>
+      <dt>Typ</dt><dd>sklep internetowy, druk na żądanie</dd>
+      <dt>Rok</dt><dd>2026</dd>
+      <dt>Język strony</dt><dd>polski, angielski, niemiecki</dd>
+      <dt>Technologie</dt><dd><div class="stack-t"><span class="ai">AI</span><span>Claude</span><span>Gemini</span><span>Workers AI</span><span>DeepL</span><span>Next.js</span><span>React</span><span>TypeScript</span><span>Tailwind CSS</span><span>Stripe</span><span>Cloudflare</span></div></dd>
+    </dl>
+  </div>
+  <div class="case">
+    <div><h4>Wyzwanie</h4><p>Sprzedaż plakatów i mat bez własnego magazynu: każde zamówienie musi samo trafić do właściwej drukarni, a jedna osoba ma obsłużyć katalog, opisy, tłumaczenia i promocję.</p></div>
+    <div><h4>Moja rola</h4><p>Pomysł, projekt i wykonanie całości: sklep, panel administracyjny, integracje płatności i drukarni, konfiguracja Cloudflare i wdrożenie.</p></div>
+    <div><h4>Rozwiązanie</h4><p>Sklep na Next.js połączony ze Stripe i trzema drukarniami oraz panel, w którym AI przygotowuje treści, a właściciel je zatwierdza.</p></div>
+    <div><h4>Efekt</h4><p>23 produkty w 3 kategoriach i 3 językach, automatyczna realizacja zamówień i szacowany koszt AI od 0,20 do ok. 6 zł miesięcznie.</p></div>
+  </div>
+  <div class="viewer">
+    <div>
+      <div class="browser">
+        <div class="bar3"><i></i><i></i><i></i><span class="url p-url">retroarena.pl</span></div>
+        <div class="shotwrap"><button class="shot p-main" aria-label="Powiększ zrzut ekranu"><img class="p-img" src="img/ra/strona-glowna.webp" alt="" width="1200" height="750" fetchpriority="high"></button><button class="navbtn prev p-prev" aria-label="Poprzedni zrzut ekranu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="navbtn next p-next" aria-label="Następny zrzut ekranu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="capline"><p class="cap p-cap" aria-live="polite"></p><span class="count p-count"></span></div>
+    </div>
+    <div class="pcol">
+      <div class="phone"><button class="p-phone-btn" aria-label="Powiększ widok na telefonie"><img class="p-phone" src="img/ra/telefon-glowna.webp" loading="lazy" alt="Retro Arena na telefonie: strona główna" width="390" height="844"></button></div>
+      <div class="pswap" role="group" aria-label="Widok na telefonie">
+        <button aria-pressed="true" data-p="telefon-glowna" data-a="strona główna">Sklep</button>
+        <button aria-pressed="false" data-p="telefon-produkt" data-a="strona produktu">Produkt</button>
+      </div>
+    </div>
+  </div>
+  <div class="strip"><button class="navbtn prev s-prev" aria-label="Przewiń miniatury w lewo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="thumbs"></div><button class="navbtn next s-next" aria-label="Przewiń miniatury w prawo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <div class="feat">
+    <div><h4>Dla klientów</h4><ul>
+      <li>Sklep po polsku, angielsku i niemiecku, z wyszukiwarką, filtrami po tagach i cenie oraz wyszukiwaniem po zdjęciu</li>
+      <li>„Zobacz na swojej ścianie”: plakat w wybranym rozmiarze i ramie na zdjęciu pokoju klienta, także z pomocą AI</li>
+      <li>Czat z asystentem AI, który odpowiada na pytania o produkty, rozmiary i dostawę, oraz strona ze statusem zamówienia</li>
+      <li>Płatność BLIK-iem lub kartą, kody rabatowe, opinie klientów i formularz odstąpienia od umowy</li>
+    </ul></div>
+    <div><h4>Zamówienia i sprzedaż</h4><ul>
+      <li>Zamówienie samo trafia do Gelato, Printful lub Printify; koszyk z różnych drukarni dzielony na osobne zlecenia</li>
+      <li>Zabezpieczenie przed podwójnym zleceniem druku, e-maile z numerem przesyłki i alert przy błędzie</li>
+      <li>Wyniki sprzedaży, kampanie e-mail, kody rabatowe i moderacja opinii w jednym panelu</li>
+      <li>Księgowość: rejestr sprzedaży do pobrania, dane firmy, regulamin i faktury</li>
+    </ul></div>
+    <div><h4>Panel i AI</h4><ul>
+      <li>Nowy produkt z jednej grafiki: AI pisze opis, tagi i tłumaczenia, przygotowuje aranżacje i krótki film</li>
+      <li>Studio AI do zdjęć, tekstów i filmów oraz asystent, który proponuje lepsze opisy, wnioski ze sprzedaży i kampanie</li>
+      <li>Posty i publikacja na Facebooku, Instagramie, TikToku i Pintereście, grafiki z Canva</li>
+      <li>Do wyboru Claude, Gemini, OpenAI lub OpenRouter, obrazy z Cloudflare Workers AI, tłumaczenia z DeepL</li>
+    </ul></div>
+    <div><h4>Technika i bezpieczeństwo</h4><ul>
+      <li>Next.js 16 (App Router), React 19, TypeScript i Tailwind CSS 4</li>
+      <li>Hosting na Cloudflare Workers, pliki do druku w R2, publikacja zmian jednym kliknięciem z panelu</li>
+      <li>Kontrola kluczy i sekretów przed każdym wdrożeniem, limity zapytań do czatu, panel dostępny tylko lokalnie</li>
+      <li>Mapa strony, dane strukturalne produktów i osobne adresy dla każdej wersji językowej</li>
+    </ul></div>
+  </div>
+  </article>
+  <article class="proj" data-proj="evol">
+  <div class="rhead">
+    <div>
+      <h3>Evol Miniatures <small>PHP i MySQL</small></h3>
+      <p>Katalog drukowalnych miniatur 2D do gier bitewnych i RPG. Odwiedzający przeglądają ponad 70 figurek, filtrują je i przechodzą do twórców po modele 3D. Zarejestrowani użytkownicy zapisują ulubione i pobierają pliki, a administrator zarządza całością we własnym panelu. Stronę zbudowaną w 2020 roku przebudowałem w 2026: nowy wygląd, konta użytkowników, panel, statystyki i SEO.</p>
+    </div>
+    <dl class="facts">
+      <dt>Adres</dt><dd><a href="https://evolminiatures.com" target="_blank" rel="noopener">evolminiatures.com</a></dd>
+      <dt>Typ</dt><dd>katalog miniatur do druku z kontami użytkowników</dd>
+      <dt>Rok</dt><dd>2020, przebudowa 2026</dd>
+      <dt>Język strony</dt><dd>angielski</dd>
+      <dt>Technologie</dt><dd><div class="stack-t"><span>PHP</span><span>MySQL</span><span>JavaScript</span><span>HTML i CSS</span><span>Apache</span></div></dd>
+    </dl>
+  </div>
+  <div class="case">
+    <div><h4>Wyzwanie</h4><p>Katalog z 2020 roku trzeba było rozbudować o konta użytkowników, panel administratora, statystyki i lepsze SEO, bez utraty danych i starych linków.</p></div>
+    <div><h4>Moja rola</h4><p>Projekt i programowanie w PHP i MySQL, nowy wygląd, panel administratora, przeniesienie danych i wdrożenie na serwerze Apache.</p></div>
+    <div><h4>Rozwiązanie</h4><p>Nowa wersja z kontami, ulubionymi i pobieraniem plików, panelem do zarządzania figurkami i użytkownikami oraz czytelnymi adresami stron.</p></div>
+    <div><h4>Efekt</h4><p>Ponad 70 figurek w katalogu, statystyki kliknięć, pobrań i ulubionych, przekierowania starych linków i automatyczna mapa strony.</p></div>
+  </div>
+  <div class="viewer">
+    <div>
+      <div class="browser">
+        <div class="bar3"><i></i><i></i><i></i><span class="url p-url">evolminiatures.com</span></div>
+        <div class="shotwrap"><button class="shot p-main" aria-label="Powiększ zrzut ekranu"><img class="p-img" src="img/evol/strona-glowna.webp" alt="" width="1200" height="750"></button><button class="navbtn prev p-prev" aria-label="Poprzedni zrzut ekranu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="navbtn next p-next" aria-label="Następny zrzut ekranu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+      </div>
+      <div class="capline"><p class="cap p-cap" aria-live="polite"></p><span class="count p-count"></span></div>
+    </div>
+    <div class="pcol">
+      <div class="phone"><button class="p-phone-btn" aria-label="Powiększ widok na telefonie"><img class="p-phone" src="img/evol/telefon-glowna.webp" loading="lazy" alt="Evol Miniatures na telefonie: strona główna" width="390" height="845"></button></div>
+      <div class="pswap" role="group" aria-label="Widok na telefonie">
+        <button aria-pressed="true" data-p="telefon-glowna" data-a="strona główna">Lista</button>
+        <button aria-pressed="false" data-p="telefon-figurka" data-a="strona figurki">Figurka</button>
+      </div>
+    </div>
+  </div>
+  <div class="strip"><button class="navbtn prev s-prev" aria-label="Przewiń miniatury w lewo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><div class="thumbs"></div><button class="navbtn next s-next" aria-label="Przewiń miniatury w prawo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+  <div class="feat">
+    <div><h4>Dla odwiedzających</h4><ul>
+      <li>Wyszukiwarka, filtry (typ, rozmiar, twórca, tagi) i sortowanie, w tym najwyżej oceniane i najpopularniejsze</li>
+      <li>Strona figurki z oceną w gwiazdkach, pełnym ekranem z powiększaniem i podobnymi figurkami</li>
+      <li>Lista doładowywana po 24 pozycje, miniatury w formacie WebP</li>
+      <li>Responsywny wygląd na telefony i tablety</li>
+    </ul></div>
+    <div><h4>Konto użytkownika</h4><ul>
+      <li>Rejestracja z aktywacją przez e-mail, przypomnienie i zmiana hasła</li>
+      <li>Ulubione figurki i historia pobrań</li>
+      <li>Zgoda na e-maile o nowościach</li>
+      <li>Edycja danych i samodzielne usunięcie konta</li>
+    </ul></div>
+    <div><h4>Panel administratora</h4><ul>
+      <li>Pulpit z podsumowaniem i automatycznym sprawdzeniem serwera</li>
+      <li>Dodawanie i edycja figurek: dane, zdjęcia z kolejnością ustawianą przeciąganiem, pliki do pobrania</li>
+      <li>Zarządzanie użytkownikami, edytor FAQ i newsletter o nowych figurkach</li>
+      <li>Statystyki kliknięć, pobrań i ulubionych</li>
+    </ul></div>
+    <div><h4>Technika i SEO</h4><ul>
+      <li>Czytelne adresy figurek z przekierowaniem starych linków</li>
+      <li>Automatyczne sitemap.xml, robots.txt i podgląd linków w mediach społecznościowych</li>
+      <li>Samoczynna aktualizacja bazy danych bez utraty danych</li>
+      <li>Kopia zapasowa do ZIP, wysyłka przez SMTP, ochrona katalogów i limit prób logowania</li>
+    </ul></div>
+  </div>
+  </article>
+</div></section>
+<dialog class="lb" id="evLb" aria-label="Powiększony zrzut ekranu"><form method="dialog"><span class="lbinfo"><b id="evLbCount"></b> <span id="evLbCap"></span></span><a class="lbopen" id="evLbOpen" href="#" target="_blank" rel="noopener">Otwórz w nowej karcie</a><button>Zamknij</button></form><img id="evLbImg" src="" alt=""><button type="button" class="navbtn lbnav prev" id="evLbPrev" aria-label="Poprzedni zrzut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" class="navbtn lbnav next" id="evLbNext" aria-label="Następny zrzut"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></dialog>
+
+<style>
+.sec-h{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:16px 40px;align-items:end;margin-bottom:clamp(24px,3vw,40px)}
+.sec-h p{margin:0;color:var(--mute);max-width:60ch}
+.jobs{display:grid;gap:14px}
+.job{display:grid;grid-template-columns:minmax(150px,220px) minmax(0,1fr);gap:8px 36px;padding:26px 0;border-top:1px solid var(--rule);scroll-margin-top:80px}
+.job:target,.job.flash{background:linear-gradient(90deg,color-mix(in srgb,var(--or) 10%,transparent),transparent 60%)}
+.when{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.when small{display:block;font-weight:400;color:var(--mute);font-size:14px;margin-top:4px;white-space:normal}
+.job h3{font-size:clamp(21px,2.2vw,26px)}
+.org{color:var(--mute);margin:6px 0 14px}
+.job ul{margin:0;padding:0;list-style:none;columns:2 300px;column-gap:36px}
+.job li{break-inside:avoid;padding:0 0 8px 18px;position:relative}
+.job li::before{content:"";position:absolute;left:0;top:.7em;width:7px;height:2px;background:var(--or)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.tag{font-size:13px;padding:3px 10px;border-radius:999px;border:1px solid var(--rule);color:var(--mute)}
+.now-badge{display:inline-block;font-size:13px;font-weight:600;color:#111;background:var(--or);border-radius:999px;padding:2px 10px;margin-left:8px;vertical-align:middle;letter-spacing:0}
+@media(max-width:720px){.sec-h{grid-template-columns:minmax(0,1fr)}.job{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="doswiadczenie"><div class="wrap">
+  <div class="sec-h">
+    <h2>Doświadczenie zawodowe</h2>
+    <p>Od wsparcia użytkowników i administracji, przez projektowanie stron i e-commerce, po własną działalność serwisową.</p>
+  </div>
+  <div class="jobs" id="jobs"></div>
+</div></section>
+
+<style>
+.dark{background:light-dark(#111214,#0c0d0f);color:#eceef0}
+.dark .sec-h p{color:#a3a7ae}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(24px,3vw,48px)}
+.meter{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 14px;padding:14px 0;border-bottom:1px solid #2c2f34}
+.meter .nm{font-weight:500}
+.meter .lv{font-size:14px;color:#a3a7ae;white-space:nowrap}
+.bar{grid-column:1/-1;height:6px;border-radius:3px;background:#2c2f34;overflow:hidden}
+.bar i{display:block;height:100%;background:#ff4f00;border-radius:3px}
+.dark h3{font-size:20px;margin-bottom:6px}
+.soft{list-style:none;padding:0;margin:0}
+.soft li{padding:12px 0;border-bottom:1px solid #2c2f34;display:flex;gap:12px}
+.soft li::before{content:"";flex:none;width:8px;height:8px;margin-top:.55em;border-radius:50%;border:2px solid #ff4f00}
+.lvl-note{font-size:13px;color:#a3a7ae;margin-top:12px}
+</style>
+<section class="band dark" id="umiejetnosci"><div class="wrap">
+  <div class="sec-h">
+    <h2>Umiejętności</h2>
+    <p>Poziomy zgodnie z moim CV: bardzo dobra i dobra znajomość.</p>
+  </div>
+  <div class="skills">
+    <div>
+      <h3>Technologie i narzędzia</h3>
+      <div id="meters"></div>
+      <p class="lvl-note">Pełny pasek: bardzo dobra znajomość. Krótszy: dobra znajomość.</p>
+    </div>
+    <div>
+      <h3>Praca z ludźmi i inne</h3>
+      <ul class="soft">
+        <li>Serwis, modernizacja i optymalizacja komputerów PC, zarówno software, jak i hardware</li>
+        <li>Praca w zespole, łatwość nawiązywania kontaktów, kierowanie grupą</li>
+        <li>Szkolenie pracowników z obsługi programów i systemów CMS</li>
+        <li>Obsługa klienta przez telefon, e-mail i Messengera</li>
+        <li>Język angielski: poziom komunikatywny w mowie i piśmie</li>
+        <li>Prawo jazdy kat. B</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:clamp(28px,4vw,64px)}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 22px;padding:18px 0;border-top:1px solid var(--rule)}
+.edu .yr{font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap;min-width:7.5em}
+.edu b{font-weight:600;display:block;line-height:1.3}
+.edu span{color:var(--mute);font-size:15px;display:block;margin-top:4px}
+.deg{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.cert{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.cert li{background:var(--panel);border:1px solid var(--rule);border-radius:14px;padding:16px 18px}
+.cert b{display:block;font-weight:600;line-height:1.3}
+.cert span{color:var(--mute);font-size:15px}
+.ints{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.ints span{padding:8px 14px;border-radius:999px;background:var(--panel);border:1px solid var(--rule);font-size:15px}
+.sub{font-size:20px;margin:36px 0 0}
+@media(max-width:600px){.edu li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="wyksztalcenie"><div class="wrap two">
+  <div>
+    <h2>Wykształcenie</h2>
+    <ul class="edu">
+      <li><div class="yr">2010–2012</div><div><b>Wyższa Szkoła Biznesu w Dąbrowie Górniczej</b><span>Studia uzupełniające magisterskie, niestacjonarne. Kierunek informatyka, specjalność informatyka kwantowa.</span><em class="deg" style="font-style:normal">magister inżynier</em></div></li>
+      <li><div class="yr">2006–2010</div><div><b>Wyższa Szkoła Informatyki i Zarządzania w Bielsku-Białej</b><span>Studia inżynierskie, stacjonarne. Kierunek informatyka, specjalność systemy informatyczne.</span><em class="deg" style="font-style:normal">inżynier</em></div></li>
+      <li><div class="yr">2003–2006</div><div><b>I Liceum Profilowane im. Władysława Szybińskiego w Cieszynie</b><span>Klasa o profilu zarządzanie informacją.</span></div></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Szkolenia i certyfikaty</h2>
+    <ul class="cert">
+      <li><b>Programming for Everybody (Getting Started with Python)</b><span>Szkolenie z programowania w Pythonie, zakończone certyfikatem.</span></li>
+      <li><b>Podstawy przedsiębiorczości</b><span>Kurs e-learningowy Narodowego Banku Polskiego, zakończony certyfikatem.</span></li>
+      <li><b>Kurs kasjera walutowo-złotówkowego</b><span>Przygotowanie do pracy w kantorze wymiany walut, zakończone certyfikatem.</span></li>
+    </ul>
+    <h3 class="sub">Zainteresowania</h3>
+    <div class="ints">
+      <span>Tworzenie stron WWW</span><span>Oprogramowanie i sprzęt komputerowy</span><span>Elektronika</span><span>Astronomia</span><span>Fotografia</span><span>Turystyka</span><span>Muzyka</span><span>Filmy i seriale</span><span>Gry komputerowe</span>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.contact{background:var(--or);color:#111}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px 56px;align-items:center}
+.contact h2{font-size:clamp(34px,5vw,60px)}
+.contact p{margin:16px 0 0;font-size:17px;max-width:46ch}
+.cards{display:grid;gap:12px}
+.cc{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:6px 14px;background:#111;color:#f2f2f2;border-radius:16px;padding:18px 20px}
+.cc small{display:block;color:#a3a7ae;font-size:13px}
+.cc a{font-size:clamp(17px,2vw,21px);font-weight:600;text-decoration:none;overflow-wrap:anywhere}
+.cc a:hover{text-decoration:underline}
+.copy{min-height:44px;padding:0 16px;border-radius:999px;border:1.5px solid #555;background:none;color:#f2f2f2;font:inherit;font-size:14px;cursor:pointer}
+.copy:hover{border-color:#ff4f00}
+.contact :focus-visible{outline-color:#111}
+@media(max-width:900px){.contact .wrap{grid-template-columns:minmax(0,1fr)}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--mute);background:var(--bg)}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<section class="band contact" id="kontakt"><div class="wrap">
+  <div>
+    <h2>Masz problem z komputerem albo potrzebujesz strony?</h2>
+    <p>Napisz lub zadzwoń. Odpowiadam też na Messengerze i chętnie porozmawiam o współpracy lub nowej pracy.</p>
+  </div>
+  <div class="cards">
+    <div class="cc"><div><small>E-mail</small><a href="mailto:wojciech@ciebiera.int.pl">wojciech@ciebiera.int.pl</a></div><button class="copy" data-c="wojciech@ciebiera.int.pl">Kopiuj</button></div>
+    <div class="cc"><div><small>Telefon</small><a href="tel:+48669922804">+48 669 922 804</a></div><button class="copy" data-c="+48669922804">Kopiuj</button></div>
+  </div>
+</div></section>
+<footer><div class="wrap"><span>© <span id="yr"></span> Wojciech Ciebiera, Cieszyn</span><span>PC Help: helpdesk, serwis i strony WWW</span></div></footer>
+
+<style>
+/* Wspólna skala: typografia i odstępy dla wszystkich rozdzielczości */
+:root{
+--fs-label:13px;--fs-small:clamp(13.5px,13.2px + .1vw,14.5px);--fs-body:clamp(15.5px,15.2px + .12vw,16.5px);--fs-lead:clamp(16px,15.4px + .25vw,17.5px);
+--fs-h4:clamp(17px,16px + .3vw,19px);--fs-h3:clamp(20px,17.5px + .7vw,25px);--fs-h2:clamp(27px,21.5px + 1.6vw,40px);--fs-h1:clamp(40px,28px + 3.8vw,76px);
+--sp-1:4px;--sp-2:8px;--sp-3:12px;--sp-4:16px;--sp-5:24px;--sp-6:32px;--sp-7:48px;
+--gut:clamp(16px,4.5vw,64px);--sec:clamp(56px,7vw,104px);--head:clamp(28px,3.4vw,48px);--block:clamp(20px,2.4vw,32px)}
+body{font-size:var(--fs-body);line-height:1.6}
+p,li,dd{text-wrap:pretty}
+h2{font-size:var(--fs-h2);line-height:1.08}
+.band{padding-block:var(--sec);padding-inline:var(--gut)}
+.nav .wrap{max-width:calc(1240px + 2 * var(--gut));padding:var(--sp-3) var(--gut);gap:var(--sp-2) var(--sp-5)}
+footer{padding:var(--sp-5) var(--gut);font-size:var(--fs-small)}
+/* hero */
+.hero{padding-top:clamp(40px,6vw,88px);padding-bottom:0}
+.hero h1{font-size:var(--fs-h1)}
+.top{gap:var(--sp-6) clamp(24px,4vw,64px)}
+.role{font-size:var(--fs-h4);margin:var(--sp-4) 0 0;line-height:1.35}
+.intro{font-size:var(--fs-lead);line-height:1.6;margin:var(--sp-4) 0 var(--sp-5)}
+.cta{gap:var(--sp-3)}
+.btn{font-size:var(--fs-body);padding:0 var(--sp-5)}
+/* oś czasu */
+.inst{padding-top:var(--head);padding-bottom:var(--sec)}
+.panel{padding:var(--block)}
+.readout{gap:var(--sp-1) var(--sp-5);padding-bottom:var(--sp-4)}
+.ro-name{font-size:var(--fs-h4)}
+.ro-sub,.vlist small{font-size:var(--fs-small)}
+.ro-kind{font-size:var(--fs-small)}
+.vlist{margin-top:var(--sp-2)}
+.vlist button{padding:var(--sp-3) 0;gap:var(--sp-4);grid-template-columns:max-content minmax(0,1fr)}
+.vlist .y{min-width:5.4em}
+.hint{margin-top:var(--sp-3);font-size:var(--fs-label)}
+/* nagłówki sekcji */
+.sec-h{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--sp-4) var(--sp-7);margin-bottom:var(--head)}
+.sec-h p{font-size:var(--fs-body);line-height:1.6;max-width:none}
+.rhead p,.contact p{max-width:none}
+/* realizacje */
+.rhead{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--sp-5) var(--sp-7);margin-bottom:var(--block)}
+.rhead h3{font-size:var(--fs-h3);gap:var(--sp-3)}
+.rhead p{font-size:var(--fs-lead);margin-top:var(--sp-4)}
+.facts{font-size:var(--fs-small);padding:var(--sp-4) var(--sp-5);gap:var(--sp-3) var(--sp-5)}
+.viewer{gap:var(--block)}
+.cap{font-size:var(--fs-small);margin-top:var(--sp-3)}
+.pswap{margin-top:var(--sp-3)}
+.thumbs{margin-top:var(--block);gap:var(--sp-3)}
+.th span{font-size:var(--fs-label);padding:var(--sp-2) var(--sp-3)}
+.feat{margin-top:var(--head);padding-top:var(--head);gap:var(--block) var(--sp-6)}
+.feat h4{font-size:var(--fs-h4);margin:0 0 var(--sp-3);line-height:1.25}
+.feat li{font-size:var(--fs-small);padding:var(--sp-2) 0 var(--sp-2) 18px;line-height:1.5}
+.feat li::before{top:calc(var(--sp-2) + .75em)}
+/* doświadczenie */
+.jobs{gap:0}
+.job{padding:var(--block) 0;gap:var(--sp-3) var(--sp-7)}
+.job h3{font-size:var(--fs-h3);line-height:1.15}
+.when{font-size:var(--fs-body)}
+.when small{font-size:var(--fs-small);margin-top:var(--sp-1)}
+.org{margin:var(--sp-2) 0 var(--sp-4);font-size:var(--fs-body)}
+.job ul{column-gap:var(--sp-7)}
+.job li{padding:0 0 var(--sp-2) 18px;line-height:1.55}
+.job li::before{top:.75em}
+.tags{margin-top:var(--sp-3);gap:var(--sp-2)}
+.tag,.stack-t span{font-size:var(--fs-label)}
+/* umiejętności */
+.skills{gap:var(--head) var(--sp-7)}
+.dark h3{font-size:var(--fs-h4);margin-bottom:var(--sp-2);line-height:1.25}
+.meter{padding:var(--sp-3) 0;gap:var(--sp-2) var(--sp-4)}
+.meter .lv{font-size:var(--fs-small)}
+.soft li{padding:var(--sp-3) 0;gap:var(--sp-3);line-height:1.5}
+.lvl-note{margin-top:var(--sp-3);font-size:var(--fs-label)}
+/* wykształcenie */
+.two{gap:var(--head) var(--sp-7)}
+ul.edu,ul.cert{margin-top:var(--head)}
+.edu li{padding:var(--sp-4) 0;gap:var(--sp-1) var(--sp-5)}
+.edu b,.cert b{font-size:var(--fs-body)}
+.edu span,.cert span{font-size:var(--fs-small);line-height:1.5;margin-top:var(--sp-1)}
+.deg{margin-top:var(--sp-2)}
+.cert{gap:var(--sp-3)}
+.cert li{padding:var(--sp-4) var(--sp-5)}
+.sub{font-size:var(--fs-h4);margin-top:var(--sp-6)}
+.ints{margin-top:var(--sp-3);gap:var(--sp-2)}
+.ints span{font-size:var(--fs-small);padding:var(--sp-2) var(--sp-4)}
+/* kontakt */
+.contact .wrap{gap:var(--block) var(--sp-7)}
+.contact h2{font-size:clamp(30px,22px + 2.3vw,50px);line-height:1.05}
+.contact p{font-size:var(--fs-lead);margin-top:var(--sp-4)}
+.cards{gap:var(--sp-3)}
+.cc{padding:var(--sp-4) var(--sp-5);gap:var(--sp-1) var(--sp-4)}
+.cc small{font-size:var(--fs-label)}
+.cc a{font-size:min(var(--fs-h4),4.4vw);overflow-wrap:normal;word-break:normal}
+.proj+.proj{margin-top:var(--sec);padding-top:var(--sec);border-top:1px solid #2c2f34}
+.stack-t span.ai{border-color:#ff4f00;color:#ff8a52;font-weight:600}
+.lb{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:rgba(5,6,8,.94);overflow:auto;overscroll-behavior:contain}
+.lb::backdrop{background:rgba(5,6,8,.6)}
+.lb form{position:sticky;top:0;z-index:1;display:flex;justify-content:flex-end;align-items:center;gap:var(--sp-2);padding:var(--sp-3);background:linear-gradient(rgba(5,6,8,.95),rgba(5,6,8,.75))}
+.lb img{display:block;width:auto;max-width:min(1366px,calc(100% - 24px));height:auto;margin:0 auto var(--sp-5)}
+.lbopen{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1.5px solid #555;color:#f2f2f2;text-decoration:none;font-weight:500;font-size:var(--fs-small)}
+.lbopen:hover{border-color:#ff4f00}
+@media(max-width:720px){.sec-h{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.rhead{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+.photo{width:clamp(120px,36vw,150px)}
+.feat{padding-top:var(--block)}
+.cert li{padding:var(--sp-4)}
+.cc{padding:var(--sp-4)}
+}
+
+/* galeria: strzałki, pasek miniatur, case study (2026-12) */
+.shotwrap{position:relative}
+.navbtn{position:absolute;top:50%;transform:translateY(-50%);z-index:2;display:grid;place-items:center;width:44px;height:44px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.28);background:rgba(13,14,16,.74);color:#fff;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);transition:background .2s,border-color .2s,color .2s,opacity .2s}
+.navbtn svg{width:20px;height:20px}
+.navbtn:hover:not([disabled]){background:#ff4f00;border-color:#ff4f00;color:#111}
+.navbtn:focus-visible{outline:3px solid #ff4f00;outline-offset:2px}
+.shotwrap .prev{left:12px}.shotwrap .next{right:12px}
+.capline{display:flex;gap:var(--sp-4);align-items:baseline;justify-content:space-between}
+.capline .cap{flex:1}
+.count{font-size:var(--fs-label);color:#a9adb4;font-variant-numeric:tabular-nums;white-space:nowrap}
+.strip{display:flex;align-items:center;gap:var(--sp-2);margin-top:var(--block)}
+.strip .navbtn{position:static;transform:none;flex:none;width:40px;height:40px}
+.strip .navbtn[disabled]{opacity:.28;cursor:default}
+.proj .thumbs{position:relative;display:flex;flex:1;gap:var(--sp-3);margin:0;padding:3px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;overscroll-behavior-x:contain}
+.proj .thumbs::-webkit-scrollbar{display:none}
+.proj .th{flex:0 0 calc((100% - 5 * var(--sp-3)) / 6);scroll-snap-align:start}
+@media(max-width:1100px){.proj .th{flex-basis:calc((100% - 3 * var(--sp-3)) / 4)}}
+@media(max-width:700px){.proj .th{flex-basis:calc((100% - 2 * var(--sp-3)) / 2.4)}.shotwrap .navbtn{width:38px;height:38px}.shotwrap .prev{left:8px}.shotwrap .next{right:8px}}
+@media(max-width:420px){.strip .navbtn{width:34px;height:34px}}
+.case{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:0 0 var(--block);border:1px solid #2c2f34;border-radius:14px;overflow:hidden;background:#17191c}
+.case>div{padding:var(--sp-4) var(--sp-5);border-left:1px solid #2c2f34}
+.case>div:first-child{border-left:0}
+.case h4{margin:0 0 var(--sp-2);font-size:var(--fs-label);font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:#ff8a52}
+.case p{margin:0;font-size:var(--fs-small);line-height:1.5;color:#d4d6da}
+@media(max-width:1000px){.case{grid-template-columns:repeat(2,minmax(0,1fr))}.case>div:nth-child(3){border-left:0}.case>div:nth-child(n+3){border-top:1px solid #2c2f34}}
+@media(max-width:560px){.case{grid-template-columns:minmax(0,1fr)}.case>div{border-left:0}.case>div+div{border-top:1px solid #2c2f34}}
+.lbinfo{margin-right:auto;color:#d4d6da;font-size:var(--fs-small);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding-left:var(--sp-2)}
+.lbinfo b{color:#fff;font-variant-numeric:tabular-nums;margin-right:6px}
+.lbnav{position:fixed;width:52px;height:52px}
+.lbnav.prev{left:max(12px,env(safe-area-inset-left))}.lbnav.next{right:max(12px,env(safe-area-inset-right))}
+.lb.single .lbnav{display:none}
+@media(max-width:700px){.lbnav{top:auto;bottom:max(16px,env(safe-area-inset-bottom));transform:none;width:48px;height:48px}.lbinfo #evLbCap{display:none}}
+@media(prefers-reduced-motion:reduce){.proj .thumbs{scroll-behavior:auto}}
+</style>
+<script>
+{
+const JOBS=[
+ {id:"pchelp",s:2018.92,e:null,from:"12.2018",to:null,role:"Informatyk helpdesk",org:"PC Help, Cieszyn",type:"Działalność nierejestrowana",short:"PC Help",
+  items:["Zdalne rozwiązywanie problemów z oprogramowaniem i sprzętem komputerowym","Zdalna pomoc w instalacji i konfiguracji oprogramowania oraz urządzeń peryferyjnych","Identyfikacja i naprawa problemów technicznych zgłaszanych przez użytkowników","Przygotowywanie ofert sprzętu komputerowego","Składanie, instalacja, konfiguracja i utrzymanie komputerów, drukarek i urządzeń sieciowych","Kontakt z klientami przez telefon, e-mail i Messengera"],
+  tags:["Helpdesk","Serwis PC","Sieci","Windows"]},
+ {id:"msmeble",s:2018.45,e:2018.88,from:"06.2018",to:"11.2018",role:"Organizator obsługi sprzedaży internetowej",org:"MS-Meble Małyjurek Sp. z o.o., Puńców",type:"Umowa o pracę",short:"MS-Meble",
+  items:["Zarządzanie kontem w serwisie aukcyjnym Allegro.pl","Porównywanie cen u konkurencji za pomocą Ceneo.pl","Dodawanie, aktualizacja i usuwanie produktów w sklepie internetowym","Zarządzanie kategoriami, optymalizacja opisów i zdjęć","Obróbka grafiki w programie Photoshop","Monitorowanie i realizacja zamówień, zarządzanie stanem magazynowym","Obsługa zapytań klientów o produkty, zamówienia i zwroty","Wdrażanie automatyzacji i nowych technologii","Dbanie o bezpieczeństwo transakcji online i danych klientów"],
+  tags:["E-commerce","Allegro","Photoshop"]},
+ {id:"zacheusz",s:2016.25,e:2017.16,from:"04.2016",to:"02.2017",role:"Projektant stron internetowych",org:"Stowarzyszenie Szkoły Nowej Ewangelizacji „Zacheusz”, Cieszyn",type:"Staż i umowa o pracę",short:"Zacheusz",
+  items:["Tworzenie estetycznych i funkcjonalnych layoutów stron","Układanie treści, kolorystyki, elementów audio i animacji","Przygotowanie i optymalizacja obrazów w Photoshopie","Projektowanie grafik, ikon i banerów","Projekty responsywne dla różnych urządzeń i rozdzielczości","Obsługa bazy danych MySQL","Publikacja stron, testy i walidacja","Szkolenie pracowników z obsługi systemu CMS","Aktualizacja, rozbudowa i utrzymanie zaplecza technicznego stron"],
+  tags:["Web design","RWD","MySQL","CMS","Photoshop"]},
+ {id:"synergia",s:2013.75,e:2014.92,from:"10.2013",to:"11.2014",role:"Informatyk",org:"SYNERGIA Michał Zając, Nowy Targ",type:"Umowa o pracę",short:"Synergia",
+  items:["Budowa sklepu internetowego od podstaw w PHP, HTML i CSS","Tworzenie i aktualizacja ofert sklepowych","Obsługa serwisu aukcyjnego Aukro.cz","Zarządzanie bazą danych MySQL sklepu","Automatyzacja procesów w sklepie","Obróbka grafiki produktów w Photoshopie","Zarządzanie magazynem oraz realizacja i wysyłka zamówień"],
+  tags:["PHP","HTML + CSS","MySQL","E-commerce"]},
+ {id:"pup",s:2012.92,e:2013.27,from:"12.2012",to:"04.2013",role:"Referent w Dziale Organizacyjnym",org:"Powiatowy Urząd Pracy, Cieszyn",type:"Umowa o pracę",short:"PUP",
+  items:["Nadzór nad rozwojem i eksploatacją oprogramowania","Administrowanie systemem komputerowym i bazą danych","Planowanie i rozbudowa sieci, przenoszenie i podłączanie stanowisk","Szkolenie pracowników z obsługi programów","Wdrożenie systemu obiegu dokumentów i podpisu elektronicznego","Obsługa programu Syriusz i zestawienia wypłat"],
+  tags:["Administracja","Sieci","Bazy danych"]},
+ {id:"mk",s:2009.5,e:2009.58,from:"07.2009",to:"07.2009",role:"Praktykant",org:"MK Pracownia Projektowa Mieczysław Krysta, Cieszyn",type:"Praktyka",short:"Praktyka MK",
+  items:["Dbanie o bezawaryjną pracę komputerów firmowych","Instalacja, aktualizacja i konfiguracja systemów Windows","Prospekty reklamowe projektów z ArchiCAD-a opracowane w Photoshopie"],
+  tags:["Windows","Photoshop"]}
+];
+const EDU=[
+ {id:"wyksztalcenie",s:2003.67,e:2006.5,short:"Liceum, Cieszyn",name:"I Liceum Profilowane w Cieszynie",sub:"Profil: zarządzanie informacją",from:"2003",to:"2006"},
+ {id:"wyksztalcenie",s:2006.75,e:2010.5,short:"Inżynier, WSIiZ",name:"WSIiZ w Bielsku-Białej",sub:"Informatyka, systemy informatyczne. Tytuł inżyniera",from:"2006",to:"2010"},
+ {id:"wyksztalcenie",s:2010.75,e:2012.5,short:"Magister, WSB",name:"WSB w Dąbrowie Górniczej",sub:"Informatyka kwantowa. Tytuł magistra inżyniera",from:"2010",to:"2012"}
+];
+const SK=[["Microsoft Windows XP, Vista, 7, 10, 11",1],["MS Office: Word, Excel, PowerPoint",1],["Adobe Photoshop",1],["Serwis i optymalizacja PC",1],["HTML i CSS",.62],["PHP",.62],["MySQL",.62],["Python",.62]];
+const d=new Date(),NOW=d.getFullYear()+d.getMonth()/12+d.getDate()/365;
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const dur=(s,e)=>{const m=Math.max(1,Math.round(((e??NOW)-s)*12));const y=Math.floor(m/12),r=m%12;const py=y==1?"rok":(y%10>=2&&y%10<=4&&(y%100<10||y%100>=20))?"lata":"lat";const pm=r==1?"miesiąc":(r>=2&&r<=4)?"miesiące":"miesięcy";return [y?y+" "+py:"",r?r+" "+pm:""].filter(Boolean).join(" ")};
+
+document.getElementById("jobs").innerHTML=JOBS.map(j=>`<article class="job" id="${j.id}">
+ <div class="when">${j.from} – ${j.to||"obecnie"}<small>${dur(j.s,j.e)}. ${esc(j.type)}</small></div>
+ <div><h3>${esc(j.role)}${j.e?"":'<span class="now-badge">obecnie</span>'}</h3><p class="org">${esc(j.org)}</p>
+ <ul>${j.items.map(i=>`<li>${esc(i)}</li>`).join("")}</ul>
+ <div class="tags">${j.tags.map(t=>`<span class="tag">${esc(t)}</span>`).join("")}</div></div></article>`).join("");
+
+document.getElementById("meters").innerHTML=SK.map(([n,v])=>`<div class="meter"><span class="nm">${esc(n)}</span><span class="lv">${v==1?"bardzo dobra":"dobra"}</span><div class="bar"><i style="width:${v*100}%"></i></div></div>`).join("");
+document.getElementById("yr").textContent=d.getFullYear();
+
+const A=2003,B=Math.ceil(NOW)+1,pc=y=>((y-A)/(B-A)*100).toFixed(3)+"%";
+const sc=document.getElementById("scale");
+const T_EDU=58,T_JOB=172;
+let h=`<div class="lane-l" style="top:${T_EDU-22}px">Nauka</div><div class="track" style="top:${T_EDU}px"></div>
+<div class="lane-l" style="top:${T_JOB+20}px">Praca</div><div class="track" style="top:${T_JOB}px"></div><div class="ruler">`;
+for(let y=A;y<=B;y++){const big=y%5==0;h+=`<div class="tick" style="left:${pc(y)};height:${big?10:5}px">${big&&y!=A?`<span>${y}</span>`:""}</div>`}
+h+=`</div><div class="ptr" style="left:${pc(NOW)}"><b>dziś</b></div>`;
+const all=[];
+EDU.forEach((e,i)=>all.push({...e,k:"edu",i}));
+JOBS.slice().reverse().forEach((j,i)=>all.push({...j,k:"job",i}));
+all.forEach((x,n)=>{
+ const L=pc(x.s),W=((((x.e??NOW)-x.s)/(B-A))*100).toFixed(3)+"%";
+ const cls=x.k=="edu"?"edu":(x.e?"sj":"now");
+ h+=`<button class="seg ${cls}" data-n="${n}" aria-label="${esc(x.short)}" style="left:${L};width:${W};top:${x.k=="edu"?T_EDU:T_JOB}px"></button>`;
+ if(x.k=="job"){const up=x.i%2==1;const lv=up?28:66;
+  h+=`<button class="lbl dn" data-n="${n}" style="left:${L};top:${T_JOB+14+lv-24}px;--l:${lv-24}px;padding-left:6px">${esc(x.short)}<small>${x.from.slice(3)}${x.e&&x.to.slice(3)!=x.from.slice(3)?"–"+x.to.slice(3):x.e?"":"–dziś"}</small></button>`;
+ } else {
+  h+=`<button class="lbl up" data-n="${n}" style="left:${L};top:${T_EDU-46}px;--l:0px;padding-left:2px;transform:translateX(${n==0?"0":"0"})"></button>`;
+ }
+});
+sc.innerHTML=h;
+document.getElementById("vlist").innerHTML=all.map((x,n)=>[x,n]).sort((p,q)=>q[0].s-p[0].s).map(([x,n])=>`<li class="${x.k=="edu"?"e":(x.e?"":"c")}"><button data-n="${n}"><span class="y">${x.k=="edu"?x.from+"–"+x.to:(x.from.slice(3)+(x.e?(x.to.slice(3)!=x.from.slice(3)?"–"+x.to.slice(3):""):"–dziś"))}</span><span><span class="n">${esc(x.k=="edu"?x.name:x.role)}</span><small>${esc(x.k=="edu"?x.sub:x.org)}</small></span></button></li>`).join("");
+document.getElementById("vlist").addEventListener("click",ev=>{const b=ev.target.closest("[data-n]");if(!b)return;const x=all[+b.dataset.n];const t=document.getElementById(x.id);if(t)t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"})});
+// education labels sit inside the lane above the track, to the right of the lane name
+sc.querySelectorAll(".lbl.up").forEach(b=>{const x=all[+b.dataset.n];b.innerHTML=`${esc(x.short)}<small>${x.from}–${x.to}</small>`;b.style.top=(T_EDU-42)+"px";});
+
+const roY=document.getElementById("roY"),roN=document.getElementById("roN"),roS=document.getElementById("roS"),roK=document.getElementById("roK");
+const show=n=>{const x=all[n];
+ sc.querySelectorAll(".seg").forEach(s=>s.classList.toggle("on",s.dataset.n==n));
+ if(x.k=="job"){roY.textContent=dur(x.s,x.e);roN.textContent=x.role+", "+x.short;roS.textContent=x.org;roK.textContent=x.from+" – "+(x.to||"obecnie");}
+ else{roY.textContent=x.from+"–"+x.to;roN.textContent=x.name;roS.textContent=x.sub;roK.textContent="Nauka";}
+};
+const def=all.findIndex(x=>x.k=="job"&&!x.e);
+show(def);
+sc.addEventListener("mouseover",ev=>{const b=ev.target.closest("[data-n]");if(b)show(+b.dataset.n)});
+sc.addEventListener("focusin",ev=>{const b=ev.target.closest("[data-n]");if(b)show(+b.dataset.n)});
+sc.addEventListener("mouseleave",()=>show(def));
+sc.addEventListener("click",ev=>{const b=ev.target.closest("[data-n]");if(!b)return;const x=all[+b.dataset.n];show(+b.dataset.n);const t=document.getElementById(x.id);if(t){t.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth"});t.classList.add("flash");setTimeout(()=>t.classList.remove("flash"),1800)}});
+
+
+const PROJ={
+ ra:{dir:"ra",name:"Retro Arena",items:[
+  ["strona-glowna","retroarena.pl","Strona główna","<b>Strona główna.</b> Hasło sklepu, przełącznik języka, trzy kategorie i najważniejsze informacje o płatności, druku i dostawie."],
+  ["wersja-en","retroarena.pl/en","Wersja angielska","<b>Wersja angielska.</b> Ten sam sklep po angielsku pod osobnym adresem; trzecia wersja językowa to niemiecka."],
+  ["kategoria","retroarena.pl/kategoria/plakaty","Kategoria","<b>Kategoria.</b> Plakaty z opisem, filtrami po tagach i cenie oraz sortowaniem."],
+  ["szukaj","retroarena.pl/szukaj?q=neon","Wyszukiwarka","<b>Wyszukiwarka.</b> Wyniki dla hasła „neon” ze wszystkich kategorii oraz przycisk wyszukiwania po zdjęciu."],
+  ["produkt","retroarena.pl/produkty/plakat-neon-sunset-drive","Produkt","<b>Strona produktu.</b> Wybór rozmiaru i ramy, dodanie do koszyka i przycisk „Zobacz na swojej ścianie”."],
+  ["koszyk","retroarena.pl/produkty/plakat-neon-sunset-drive","Koszyk","<b>Koszyk.</b> Wysuwany panel ze zmianą ilości, podsumowaniem i przejściem do płatności BLIK-iem lub kartą."],
+  ["status","retroarena.pl/zamowienie/status","Status zamówienia","<b>Status zamówienia.</b> Klient sprawdza paczkę po adresie e-mail i numerze zamówienia, bez zakładania konta."],
+  ["pomoc","retroarena.pl/pomoc","Pomoc","<b>Pomoc.</b> Odpowiedzi o wysyłce, realizacji, zwrotach i reklamacjach, pogrupowane tematycznie."],
+  ["panel-produkty","retroarena.pl/admin","Panel: produkty","<b>Panel: produkty.</b> Podsumowanie katalogu, lista kroków do startu sprzedaży i produkty z operacjami grupowymi."],
+  ["panel-nowy-ai","retroarena.pl/admin/produkty/z-ai","Panel: nowy produkt z AI","<b>Nowy produkt jednym kliknięciem.</b> Z jednej grafiki AI przygotowuje opis, tagi, tłumaczenia, aranżacje i film do mediów społecznościowych."],
+  ["panel-studio","retroarena.pl/admin/studio","Panel: Studio AI","<b>Studio AI.</b> Aranżacje i edycja zdjęć produktów, teksty i filmy z darmowych modeli AI; wynik trafia do sklepu dopiero po zatwierdzeniu."],
+  ["panel-asystent","retroarena.pl/admin/agent","Panel: asystent AI","<b>Asystent AI.</b> Proponuje lepsze opisy, opisy zdjęć, wnioski ze sprzedaży i szkice kampanii, które właściciel zatwierdza lub odrzuca."],
+  ["panel-social","retroarena.pl/admin/social","Panel: social media","<b>Facebook, Instagram i TikTok.</b> Połączenie kont, teksty postów i grafiki od AI oraz publikacja po zatwierdzeniu."],
+  ["panel-jezyki","retroarena.pl/admin/jezyki","Panel: języki","<b>Języki i sprzedaż za granicą.</b> Tłumaczenie produktów i reszty sklepu na angielski i niemiecki przez DeepL lub AI."],
+  ["panel-bezpieczenstwo","retroarena.pl/admin/bezpieczenstwo","Panel: bezpieczeństwo","<b>Bezpieczeństwo.</b> Automatyczne sprawdzenie, czy żaden tajny klucz nie trafi do publicznej wersji sklepu."],
+  ["panel-start","retroarena.pl/admin/start","Panel: konfiguracja","<b>Konfiguracja sklepu.</b> Kreator krok po kroku przez dane sklepu, płatności, e-maile i drukarnie, z procentem gotowości."]],
+  phone:[["telefon-glowna","Sklep na telefonie: strona główna"],["telefon-produkt","Sklep na telefonie: strona produktu"]]},
+ evol:{dir:"evol",name:"Evol Miniatures",items:[
+  ["strona-glowna","evolminiatures.com","Strona główna","<b>Strona główna.</b> Baner, wyszukiwarka, filtry i sortowanie nad siatką figurek."],
+  ["wyszukiwanie","evolminiatures.com/?query=drake","Wyszukiwanie","<b>Wyszukiwanie.</b> Wyniki dla hasła „drake” z możliwością zawężenia po typie, rozmiarze i twórcy."],
+  ["figurka","evolminiatures.com/52-alchemic-trader","Strona figurki","<b>Strona figurki.</b> Zdjęcie z trybem pełnoekranowym, ocena, parametry i przejście do modelu 3D u twórcy."],
+  ["rejestracja","evolminiatures.com/register.php","Rejestracja","<b>Rejestracja.</b> Formularz z generatorem bezpiecznego hasła, zgodą na e-maile o nowościach i aktywacją konta przez e-mail."],
+  ["profil","evolminiatures.com/account.php","Profil użytkownika","<b>Profil użytkownika.</b> Dane konta, zgoda na e-maile, zmiana hasła, usunięcie konta i historia pobrań (konto testowe)."],
+  ["ulubione","evolminiatures.com/favorites.php","Ulubione","<b>Ulubione.</b> Zalogowany użytkownik zapisuje figurki i wraca do nich jednym kliknięciem."],
+  ["faq","evolminiatures.com/faq.php","FAQ","<b>FAQ.</b> Odpowiedzi na najczęstsze pytania, edytowane przez administratora w panelu."],
+  ["panel-pulpit","evolminiatures.com/admineditor/","Panel: pulpit","<b>Panel administratora.</b> Pulpit z liczbą figurek i użytkowników oraz kontrolą konfiguracji serwera."],
+  ["panel-lista","evolminiatures.com/admineditor/view.php","Panel: figurki","<b>Lista figurek w panelu.</b> Wyszukiwanie, edycja i usuwanie pozycji katalogu."],
+  ["panel-dodaj","evolminiatures.com/admineditor/insert.php","Panel: nowa figurka","<b>Dodawanie figurki.</b> Nazwa, rozmiar, typ, twórca, tagi i opis, a niżej zdjęcia i pliki do pobrania."],
+  ["panel-edycja","evolminiatures.com/admineditor/edit.php","Panel: edycja","<b>Edycja figurki.</b> Dane, zdjęcia i pliki do pobrania na jednej stronie."],
+  ["panel-statystyki","evolminiatures.com/admineditor/stats.php","Panel: statystyki","<b>Statystyki.</b> Kliknięcia, pobrania i ulubione, z rankingiem najpopularniejszych figurek."],
+  ["panel-narzedzia","evolminiatures.com/admineditor/tools.php","Panel: narzędzia","<b>Narzędzia.</b> Kopia zapasowa całej strony do pliku ZIP i ustawienia wysyłki e-maili z wiadomością testową."],
+  ["panel-faq","evolminiatures.com/admineditor/faq.php","Panel: FAQ","<b>Edytor FAQ.</b> Dodawanie i porządkowanie pytań widocznych na stronie."]],
+  phone:[["telefon-glowna","Katalog na telefonie: lista figurek"],["telefon-figurka","Katalog na telefonie: strona figurki"]]}
+};
+const lb=document.getElementById("evLb"),lbImg=document.getElementById("evLbImg"),lbOpen=document.getElementById("evLbOpen"),lbCount=document.getElementById("evLbCount"),lbCap=document.getElementById("evLbCap");
+const lbTop=()=>{lb.scrollTop=0;lb.scrollLeft=0};
+let LB={list:[],i:0,on:null};
+const lbShow=i=>{const L=LB.list;if(!L.length)return;LB.i=(i+L.length)%L.length;const it=L[LB.i];lbImg.removeAttribute("src");lbImg.alt=it.alt;lbOpen.href=it.src;lbTop();lbImg.onload=lbTop;lbImg.src=it.src;lbCount.textContent=L.length>1?(LB.i+1)+" / "+L.length:"";lbCap.textContent=it.label||"";lb.classList.toggle("single",L.length<2);requestAnimationFrame(lbTop);if(LB.on)LB.on(LB.i)};
+const openLb=(list,i,on)=>{LB={list,i,on};lbShow(i);try{lb.showModal()}catch(e){}lbTop()};
+lb.addEventListener("close",lbTop);
+lb.addEventListener("click",ev=>{if(ev.target===lb)lb.close()});
+document.getElementById("evLbPrev").addEventListener("click",()=>lbShow(LB.i-1));
+document.getElementById("evLbNext").addEventListener("click",()=>lbShow(LB.i+1));
+lb.addEventListener("keydown",ev=>{if(LB.list.length<2)return;if(ev.key==="ArrowLeft"){ev.preventDefault();lbShow(LB.i-1)}else if(ev.key==="ArrowRight"){ev.preventDefault();lbShow(LB.i+1)}});
+let tx=0,ty=0;
+lb.addEventListener("touchstart",ev=>{tx=ev.touches[0].clientX;ty=ev.touches[0].clientY},{passive:true});
+lb.addEventListener("touchend",ev=>{if(LB.list.length<2)return;const dx=ev.changedTouches[0].clientX-tx,dy=ev.changedTouches[0].clientY-ty;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)lbShow(LB.i+(dx<0?1:-1))},{passive:true});
+const full=src=>src.replace(/\/img\/([a-z]+)\//,"/img/$1/pelne/");
+document.querySelectorAll(".proj").forEach(el=>{
+ const P=PROJ[el.dataset.proj];if(!P)return;
+ const $=q=>el.querySelector(q);
+ const img=$(".p-img"),cap=$(".p-cap"),url=$(".p-url"),cnt=$(".p-count"),th=$(".thumbs"),ph=$(".p-phone"),sp=$(".s-prev"),sn=$(".s-next");
+ const N=P.items.length,src=e=>`img/${P.dir}/${e[0]}.webp`;let cur=0;
+ th.innerHTML=P.items.map((e,i)=>`<button class="th" data-i="${i}" aria-current="${i==0}" aria-label="Zrzut ${i+1} z ${N}: ${esc(e[2])}"><img src="img/${P.dir}/mini/${e[0]}.webp" alt="" width="480" height="300" loading="lazy" decoding="async"><span>${esc(e[2])}</span></button>`).join("");
+ const edges=()=>{sp.disabled=th.scrollLeft<4;sn.disabled=th.scrollLeft+th.clientWidth>=th.scrollWidth-4};
+ const reveal=b=>{const l=b.offsetLeft,w=b.offsetWidth;if(l<th.scrollLeft||l+w>th.scrollLeft+th.clientWidth)th.scrollTo({left:l-(th.clientWidth-w)/2})};
+ const show=i=>{cur=(i+N)%N;const e=P.items[cur];img.src=src(e);img.alt=P.name+": "+e[2];cap.innerHTML=e[3];url.textContent=e[1];cnt.textContent=(cur+1)+" / "+N;
+  th.querySelectorAll(".th").forEach(b=>{const on=+b.dataset.i===cur;b.setAttribute("aria-current",on);if(on)reveal(b)});
+  const nx=new Image();nx.src=src(P.items[(cur+1)%N])};
+ show(0);edges();
+ th.addEventListener("scroll",edges,{passive:true});addEventListener("resize",edges);
+ th.addEventListener("click",ev=>{const b=ev.target.closest(".th");if(b)show(+b.dataset.i)});
+ sp.addEventListener("click",()=>th.scrollBy({left:-th.clientWidth*.85}));
+ sn.addEventListener("click",()=>th.scrollBy({left:th.clientWidth*.85}));
+ $(".p-prev").addEventListener("click",()=>show(cur-1));
+ $(".p-next").addEventListener("click",()=>show(cur+1));
+ el.addEventListener("keydown",ev=>{if(!ev.target.closest(".shotwrap,.strip"))return;if(ev.key==="ArrowLeft"){ev.preventDefault();show(cur-1)}else if(ev.key==="ArrowRight"){ev.preventDefault();show(cur+1)}});
+ const glist=()=>P.items.map(e=>({src:full(src(e)),alt:P.name+": "+e[2],label:e[2]}));
+ $(".p-main").addEventListener("click",()=>openLb(glist(),cur,show));
+ const pl=()=>P.phone.map(x=>({src:`img/${P.dir}/pelne/${x[0]}.webp`,alt:P.name+": "+x[1],label:x[1]}));
+ const btns=[...el.querySelectorAll(".pswap button")];
+ const setPhone=k=>{const b=btns[k];ph.src=`img/${P.dir}/${b.dataset.p}.webp`;ph.alt=P.name+" na telefonie: "+b.dataset.a;btns.forEach(x=>x.setAttribute("aria-pressed",x===b))};
+ btns.forEach((b,k)=>b.addEventListener("click",()=>setPhone(k)));
+ $(".p-phone-btn").addEventListener("click",()=>{const k=Math.max(0,btns.findIndex(x=>x.getAttribute("aria-pressed")==="true"));openLb(pl(),k,setPhone)});
+});
+const mb=document.getElementById("mbtn"),mn=document.getElementById("mnav");
+mb.addEventListener("click",()=>{const o=mn.classList.toggle("open");mb.setAttribute("aria-expanded",o)});
+mn.addEventListener("click",ev=>{if(ev.target.closest("a")){mn.classList.remove("open");mb.setAttribute("aria-expanded","false")}});
+document.querySelectorAll(".copy").forEach(b=>b.addEventListener("click",async()=>{try{await navigator.clipboard.writeText(b.dataset.c);b.textContent="Skopiowano"}catch(e){b.textContent="Zaznacz i skopiuj"}setTimeout(()=>b.textContent="Kopiuj",1800)}));
+}
+</script>
+</body>
+</html>
